@@ -1,0 +1,27 @@
+[
+    {
+      "script": "Índice: 1) Qué hace a Borges un buen escritor. 2) Cómo inventó una nueva forma de ficción. 3) El caso emblemático: 'Tlön, Uqbar, Orbis Tertius'. 4) Ejemplos de su influencia, desde Walsh hasta Philip K. Dick. 5) Qué podemos aprender hoy.",
+      "type": "indice"
+    },
+    {
+      "script": "Primero: ¿qué es un buen escritor? En Borges la calidad surge de la depuración: descartar lo superfluo hasta que quede sólo lo esencial. Sus textos de los años cuarenta muestran una concentración y una exactitud estilística que parecen el resultado de un proceso de eliminación constante.",
+      "type": "desarrollo"
+    },
+    {
+      "script": "Segundo: inventar un género. Borges nombró 'literatura fantástica' a algo distinto a los relatos de fantasmas del siglo XIX. Su aporte fue crear una ficción especulativa o literatura conceptual: ideas transformadas en procedimientos narrativos que otros podían adoptar.",
+      "type": "desarrollo"
+    },
+    {
+      "script": "Para visualizarlo: imagina a un lector porteño en 1940 abriendo el diario y encontrándose con un relato que parece una enciclopedia de un mundo inexistente, capaz de incidir sobre nuestra realidad.",
+      "type": "imagen",
+      "image_prompt": "Escena fotográfica en sepia de un café de Buenos Aires en 1940. Un lector sentado con el Diario de la Nación abierto; del papel emergen mapas y entradas enciclopédicas que flotan y se transforman en edificios y símbolos en la ciudad. Luz dramática, estilo realista, foco en el diario y los volúmenes imaginarios que se disuelven en la calle."
+    },
+    {
+  "script": "Tercero: mezclar géneros académicos y narrativos. Borges escribía cuentos como si fueran ensayos críticos, con notas al pie inventadas y referencias falsas que parecían eruditas. Ese cruce descolocaba al lector entre lo real y lo ficticio.",
+  "type": "desarrollo"
+},
+{
+  "script": "Para ilustrarlo: una biblioteca antigua donde los estantes no contienen libros, sino espejos y papeles sueltos con notas al pie que flotan en el aire. El lector, confundido, se ve reflejado dentro de esas referencias imposibles.",
+  "type": "imagen",
+  "image_prompt": "Interior de biblioteca barroca con luz tenue. En lugar de libros, los estantes tienen espejos. Hojas con notas al pie vuelan y flotan en el aire, reflejando al espectador. Estilo surrealista, tonos dorados y azul oscuro, atmósfera misteriosa."
+}]

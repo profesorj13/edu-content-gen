@@ -1,9 +1,12 @@
 # Archivos de credenciales y configuración sensible
 gcp-creds.json
-*.json
 config.yaml
 .env
 .env.local
+
+# Archivos de prueba con credenciales
+**/testfigma.py
+**/test_*_credentials.py
 
 # Cachés y archivos temporales
 __pycache__/

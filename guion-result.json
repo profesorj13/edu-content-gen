@@ -1,0 +1,75 @@
+{
+    "metadata": {
+      "titulo_curso": "Borges: Literatura Fantástica y Procedimientos Narrativos",
+      "num_escenas": 5,
+      "tema_principal": "Análisis de Jorge Luis Borges como escritor",
+    },
+    "escena_apertura": {
+      "tipo": "avatar",
+      "duracion_maxima": 8,
+      "audio_text": "¿Por qué Borges es considerado un gran escritor? Hoy descubriremos no solo qué lo hace excepcional, sino cómo inventó un género completamente nuevo",
+      "prompt_avatar": "Profesor entusiasta, gestos expresivos pero profesionales",
+    },
+    "escenas_desarrollo": {
+        "tipo": "presentacion_video",
+        "slides": [
+      {
+        "id": "escena_1",
+        "slide_type": "indice"
+        "audio_text": "En esta clase conversamos sobre quién fué Borges, su genio literario, mencionamos algunas de sus obras fundamentales y como en ellas aplicó su técnicas narrativas para luego analizar su impacto y su legado. Vamos a entrar en detalle de cada una de ellas.",
+        "presentacion_content": {
+          "has_image": false,
+          "image_prompt": "",
+          "contenido_markdown": "
+# Jorge Luis Borges
+## El Maestro de la Literatura Universal
+
+- 1. Introducción a Borges
+- 2. Su Genio Literario  
+- 3. Obras Fundamentales
+- 4. Técnicas Narrativas
+- 5. Legado e Influencia",
+        },
+      },
+      {
+        "id": "escena_2",
+        "slide_type": "desarrollo"
+        "audio_text": "Borges nació en Buenos Aires, Argentina en 1899. Fue un escritor, poeta, crítico literario y ensayista. Fue considerado uno de los más importantes y influyentes escritores de la literatura universal. La principal razón, fue su genio literario.",
+        "presentacion_content": {
+          "has_image": true,
+          "image_prompt": "Imagen realista, en estilo de epoca de Jorge Luis Borges",
+          "contenido_markdown": "# ¿Quién fue Jorge Luis Borges?
+
+          ## Escritor argentino (1899-1986)
+          
+          <div style="display: flex; align-items: center;">
+            <div style="flex: 1;">
+              <img src="https://v3b.fal.media/files/b/tiger/iKlqjRzLPBfX57ZAoUyTE.jpg" width="300" alt="Jorge Luis Borges">
+            </div>
+            <div style="flex: 2; padding-left: 20px;">
+              Jorge Luis Borges fue uno de los escritores más influyentes del siglo XX, reconocido mundialmente por su prosa perfecta y sus ideas revolucionarias.
+            </div>
+          </div>,
+        ""},
+      },
+      {
+        "id": "escena_3",
+        "slide_type": "imagen-o-grafico"
+        "audio_text": "Su legado literario es inmenso, entre sus obras más conocidas están 'Ficciones' y 'El Aleph'",
+        "presentacion_content": {
+          "has_image": true,
+          "image_prompt": "Tapas de libros de Jorge Luis Borges 'Fucciones y 'El Aleph'",
+          "contenido_markdown": "
+# Los libros de Borges
+
+![Libros de Borges](https://v3b.fal.media/files/b/tiger/iKlqjRzLPBfX57ZAoUyTE.jpg)",
+        },
+      },
+    ],
+    "escena_cierre": {
+      "tipo": "avatar",
+      "duracion_maxima": 8,
+      "audio_text": "Hasta la próxima; Realiza las actividades propuestas en el chat para profundizar en el tema."
+      "prompt_avatar": "Profesor entusiasta despidiendose, gestos expresivos alegres, pero profesionales",,
+    }
+  }

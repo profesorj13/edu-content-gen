@@ -1,0 +1,39 @@
+[
+  {
+    "script": "¿Por qué Jorge Luis Borges es considerado un gran escritor? En este video exploraremos cómo alcanzó una forma única de escribir, qué inventó para la literatura del siglo XX y por qué sus textos siguen transformando la manera en que entendemos la ficción.",
+    "type": "intro"
+  },
+  {
+    "script": "Primero definiremos qué es un buen escritor. Luego veremos cómo Borges afinó su voz por descarte. Analizaremos su invención de una literatura no empírica, su capacidad para hacer que la ficción actúe sobre la realidad y revisaremos ejemplos clave como Tlon, Uqbar, Orbis Tertius, Walsh y Philip K. Dick.",
+    "type": "indice"
+  },
+  {
+    "script": "¿Qué entendemos por “buen escritor”? A menudo usamos estereotipos y valoraciones rápidas. Aquí proponemos otra mirada: un buen escritor no solo tiene intención, sino que logra acercarse con precisión a lo que quiere hacer, descartando lo que no funciona. Borges, más que intentarlo, perfeccionó esa búsqueda; su obra muestra una depuración extrema de recursos y sentido.",
+    "type": "desarrollo"
+  },
+  {
+    "script": "Borges no siguió la literatura fantástica tradicional de fantasmas y vampiros del siglo XIX. Él construyó lo que podríamos llamar ficción especulativa o literatura conceptual: ideas que funcionan como procedimientos, capaces de ser replicados por otros autores. En ese sentido se parece a Duchamp o a Macedonio Fernández: no solo escribió, sino que propuso formas nuevas de concebir la novela y el cuento.",
+    "type": "desarrollo"
+  },
+  {
+    "script": "En 1940 apareció Tlon, Uqbar, Orbis Tertius, un relato que no tenía precedente. Imagina al lector de Buenos Aires abriendo el diario y encontrándose con una enciclopedia de un mundo paralelo que empieza a filtrarse en la realidad. El texto exige varias lecturas: siempre revela algo nuevo cada vez que se lo revisita.",
+    "type": "imagen",
+    "image_prompt": "Escena surrealista en estilo fotográfico y collage: un ejemplar antiguo del Diario de la Nación abierto en 1940, con las páginas transformándose en entradas enciclopédicas sobre 'Tlon' y 'Uqbar'. Al fondo, un globo terráqueo fragmentado, papeles flotando y mapas imaginarios. Iluminación cálida, textura de papel antiguo y detalles tipográficos de época."
+  },
+  {
+    "script": "Borges plantea una inversión clave: no solo nos preguntamos cómo la ficción representa la realidad, sino cómo la ficción actúa dentro de la realidad. La ficción borgiana no es ni verdadera ni falsa en términos verificables; trabaja en esa zona de incertidumbre y muestra cómo las ideas inventadas pueden generar efectos reales, consensos y hegemonías simbólicas.",
+    "type": "desarrollo"
+  },
+  {
+    "script": "Esa dinámica se observa en autores que siguieron su procedimiento. Por ejemplo, en la pieza de Walsh 'Nota al pie' —la nota crece y va ocupando la página hasta sustituir al relato— se reconoce una estrategia borgiana de intervención textual. Otro ejemplo es Philip K. Dick, en El hombre en el castillo: una novela allí contiene otra novela que imagina una realidad distinta, y esa ficción interna redefine la experiencia de los personajes.",
+    "type": "desarrollo"
+  },
+  {
+    "script": "Borges trabajó con microtextos, con objetos literarios breves y concentrados; rara vez pasó de diez páginas porque su estilo requiere precisión y síntesis máxima. Creía en una totalidad ordenada: su obra no es una moda posmoderna de fragmentación sino una construcción deliberada que busca mostrar el orden y la tensión entre verdad y ficción.",
+    "type": "desarrollo"
+  },
+  {
+    "script": "En resumen: Borges perfeccionó una forma literaria por descarte, inventó procedimientos conceptuales replicables, y demostró cómo la ficción puede incidir en la realidad. Su influencia atraviesa desde Walsh hasta Philip K. Dick. Ahora, realiza las actividades de comprobación para aplicar estas ideas: relee Tlon, identifica el procedimiento que transforma la realidad y compara con una obra contemporánea.",
+    "type": "cierre"
+  }
+]

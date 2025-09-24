@@ -1,7 +1,7 @@
 import requests
 
 # Configurá estos valores
-TOKEN = "figd_cvFgFmdQr1h4DTROH8VPGSfMyoZF1LcDXOJrQJZo"
+TOKEN = "YOUR_FIGMA_TOKEN_HERE"  # Reemplaza con tu token de Figma
 
 FILE_KEY = "mOQi6vvD9979rScuMnQ6vw" # está en la URL de tu archivo de Figma
 NODE_ID = "0:1"           # id del frame que quieras exportar
