@@ -1,0 +1,74 @@
+# Dependencias del Generador de Contenido Educativo
+# ==============================================
+# 
+# Este archivo contiene todas las dependencias necesarias para:
+# - Curador de contenido (GPT-5 Azure OpenAI)
+# - Generador de videos (fal.ai + ElevenLabs)
+# - Generador de audio (ElevenLabs TTS)
+# - Generador de presentaciones (Marp + Reveal.js)
+
+# === APIs y Clientes ===
+# Cliente de fal.ai para generación de videos con avatar
+fal-client>=0.7.0
+
+# Cliente de Azure OpenAI para curación de contenido
+openai>=1.12.0
+
+# Requests para llamadas HTTP directas (ElevenLabs, etc.)
+requests>=2.31.0
+
+# === Procesamiento de Datos ===
+# Manejo de archivos YAML para configuración
+PyYAML>=6.0
+
+# Variables de entorno
+python-dotenv>=1.0.0
+
+# === Google Cloud Storage ===
+# Para almacenamiento de archivos de audio y video
+google-cloud-storage>=2.10.0
+
+# === Generación de Presentaciones ===
+# Markdown para procesamiento de contenido
+markdown>=3.5.0
+
+# Jinja2 para templates de presentaciones
+Jinja2>=3.1.0
+
+# WeasyPrint para conversión a PDF (opcional)
+weasyprint>=60.0
+
+# === Webhook y API ===
+# FastAPI para el servidor webhook
+fastapi>=0.104.0
+
+# Uvicorn para servir la aplicación
+uvicorn[standard]>=0.24.0
+
+# Pydantic para validación de datos
+pydantic>=2.5.0
+
+# === Dependencias del Sistema para Presentaciones ===
+# NOTA: Estas dependencias requieren instalación manual del sistema:
+# 
+# 1. Node.js y MARP CLI:
+#    npm install -g @marp-team/marp-cli
+#
+# 2. ImageMagick para conversión PDF a imágenes:
+#    - macOS: brew install imagemagick
+#    - Ubuntu/Debian: sudo apt-get install imagemagick
+#    - Windows: Descargar desde https://imagemagick.org/script/download.php#windows
+
+# === Utilidades del Sistema ===
+# Estas librerías son parte de Python estándar pero se listan para claridad
+# pathlib - Manejo de rutas de archivos
+# dataclasses - Clases de datos
+# logging - Sistema de logging
+# typing - Anotaciones de tipos
+# hashlib - Funciones hash para caché
+# json - Procesamiento JSON
+# time - Funciones de tiempo
+# os - Variables de entorno y sistema
+# asyncio - Programación asíncrona
+# concurrent.futures - Procesamiento paralelo
+# datetime - Manejo de fechas y tiempos

@@ -1,0 +1,16 @@
+# Dependencias Python para el generador de presentaciones MARP
+# No hay dependencias de Python adicionales ya que usamos solo la biblioteca estándar
+
+# Dependencias del sistema (instalar manualmente):
+# 1. Node.js y npm para MARP CLI:
+#    npm install -g @marp-team/marp-cli
+#
+# 2. ImageMagick para conversión PDF a imágenes:
+#    - macOS: brew install imagemagick
+#    - Ubuntu/Debian: sudo apt-get install imagemagick
+#    - Windows: Descargar desde https://imagemagick.org/script/download.php#windows
+
+# Si necesitas dependencias adicionales en el futuro, agrégarlas aquí:
+# pathlib2>=2.3.0  # Para compatibilidad con Python < 3.4
+# typing_extensions>=3.7.4  # Para compatibilidad con Python < 3.8
+

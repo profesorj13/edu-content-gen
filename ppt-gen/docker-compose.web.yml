@@ -1,0 +1,51 @@
+# Docker Compose para el Generador de Presentaciones MARP
+# Versión WEB - Con interfaz web y puertos expuestos
+version: '3.8'
+
+services:
+  marp-generator-web:
+    build: .
+    container_name: marp-presentation-generator-web
+    ports:
+      # Exponer puerto para interfaz web
+      - "8080:8080"
+      # Puerto para preview de MARP (si se usa)
+      - "8081:8081"
+    volumes:
+      # Montar directorio local para input/output
+      - ./input:/app/input
+      - ./output:/app/output
+      # Montar el código fuente para desarrollo
+      - .:/app
+    working_dir: /app
+    environment:
+      - PYTHONPATH=/app
+      - PORT=8080
+      - PREVIEW_PORT=8081
+    # Comando para iniciar servidor web (cuando esté implementado)
+    command: python3 -m http.server 8080
+    
+    # Configuración adicional para servicio web
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Servicio adicional para preview en tiempo real
+  marp-preview:
+    build: .
+    container_name: marp-preview-server
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      - PYTHONPATH=/app
+    # Usar MARP preview server
+    command: npx @marp-team/marp-cli --server --port 3000 --watch ./output
+    restart: unless-stopped
+    depends_on:
+      - marp-generator-web
